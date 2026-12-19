@@ -18,7 +18,5 @@ A modern **Hotel Booking App** mobile UI built with **React Native** and **Expo*
    ```
    *(Or use `npm start`, `npm run android`, or `npm run ios`.)*
 
-https://redq.io/blog/build-react-listing-hotel-app-tripfinder-template
-
 ## License
 Licensed under the [MIT License](./LICENSE).
