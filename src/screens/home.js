@@ -7,6 +7,7 @@ import Background from '../components/home/Background';
 import Bookings from '../components/home/bookings/index';
 
 import * as RootNavigation from '../navigation/RootNavigation';
+import Resources from '../resources';
 
 const {height} = Dimensions.get('screen');
 
@@ -17,8 +18,8 @@ const bookings = [
         location: "New Hill Town, USA",
         price: "$700",
         priceValue: 700,
-        image: require("../../assets/home/bookings/booking-1.png"),
-        detailImage: require("../../assets/booking/portfolio.jpg"),
+        image: Resources.images.hotels.grandLuxury,
+        detailImage: Resources.images.bookingDefaultDetail,
         tag: "Featured",
         members: 500,
         rating: 5,
@@ -30,8 +31,8 @@ const bookings = [
         location: "Lakeview District, UK",
         price: "$420",
         priceValue: 420,
-        image: require("../../assets/home/bookings/booking-2.png"),
-        detailImage: require("../../assets/home/bookings/booking-2.png"),
+        image: Resources.images.hotels.otmanHall,
+        detailImage: Resources.images.hotels.otmanHall,
         tag: "New",
         members: 200,
         rating: 4,
@@ -43,8 +44,8 @@ const bookings = [
         location: "Coastal Bay, Spain",
         price: "$540",
         priceValue: 540,
-        image: require("../../assets/home/bookings/booking-1.png"),
-        detailImage: require("../../assets/booking/portfolio.jpg"),
+        image: Resources.images.hotels.azurePalace,
+        detailImage: Resources.images.hotels.azurePalace,
         tag: "Popular",
         members: 350,
         rating: 4,
@@ -56,8 +57,8 @@ const bookings = [
         location: "Fjord Quarter, Norway",
         price: "$310",
         priceValue: 310,
-        image: require("../../assets/home/bookings/booking-2.png"),
-        detailImage: require("../../assets/home/bookings/booking-2.png"),
+        image: Resources.images.hotels.nordicHaven,
+        detailImage: Resources.images.hotels.nordicHaven,
         tag: "Best Value",
         members: 180,
         rating: 3,
@@ -87,11 +88,11 @@ export default function Home() {
 
     return <SafeAreaView style={styles.screen}>
         <View style={styles.homeHeader}>
-            <Background image={require('../../assets/home/header-bg.png')} />
+            <Background image={Resources.images.homeHeaderBg} />
             <View style={styles.headerWrapper}>
                 <TopBar 
                     menuIcon="bars"
-                    profileImage={require('../../assets/home/avatar.png')}
+                    profileImage={Resources.images.avatar}
                     profileAction={()=>RootNavigation.pop()}
                 />
                 <Search

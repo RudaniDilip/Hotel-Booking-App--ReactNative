@@ -8,6 +8,7 @@ import {
 
 import * as RootNavigation from '../navigation/RootNavigation';
 import colors from '../theme/colors';
+import Resources from '../resources';
 
 import TopBar from '../components/booking/TopBar';
 import Facility from '../components/booking/Facility';
@@ -23,7 +24,7 @@ function Booking({route}) {
         location: "New Hill Town, USA",
         price: "$700",
         rating: 5,
-        detailImage: require("../../assets/booking/portfolio.jpg"),
+        detailImage: Resources.images.bookingDefaultDetail,
         description: "Experience refined comfort at Grand Luxury with panoramic hill views, heated infinity pool, private dining, and 24/7 concierge service.",
     };
 
@@ -38,7 +39,7 @@ function Booking({route}) {
                 isFavorite={isFavorite}
                 favoriteAction={()=>setIsFavorite(!isFavorite)}
             />
-            <Gallery image={hotel.detailImage || hotel.image || require("../../assets/booking/portfolio.jpg")}/>
+            <Gallery image={hotel.detailImage || hotel.image || Resources.images.bookingDefaultDetail}/>
         </View>
         <View style={styles.bookingInfo}>
             <Info
@@ -53,10 +54,10 @@ function Booking({route}) {
         </View>
         <View style={styles.bookingFooter}>
             <View style={styles.facilitiesContainer}>
-                <Facility title="Food" icon={require("../../assets/booking/food.png")} />
-                <Facility title="Pool" icon={require("../../assets/booking/pool.png")} />
-                <Facility title="Gym" icon={require("../../assets/booking/gym.png")} />
-                <Facility title="TV" icon={require("../../assets/booking/tv.png")} />
+                <Facility title="Food" icon={Resources.facilities.food} />
+                <Facility title="Pool" icon={Resources.facilities.pool} />
+                <Facility title="Gym" icon={Resources.facilities.gym} />
+                <Facility title="TV" icon={Resources.facilities.tv} />
             </View>
             <BookHotel
                 title={booked ? "BOOKING CONFIRMED ✓" : "BOOK THIS HOTEL"}

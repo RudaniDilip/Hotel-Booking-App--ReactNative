@@ -4,6 +4,7 @@ import { View, Text, Image, StyleSheet, TouchableWithoutFeedback } from 'react-n
 import StarRating from '../../common/StarRating';
 import Icon from 'react-native-vector-icons/FontAwesome5';
 import colors from '../../../theme/colors';
+import Resources from '../../../resources';
 
 const borderRadius = 10;
 
@@ -23,7 +24,7 @@ function Booking({item, onTap}) {
                 </View>
                 <View style={styles.membersContainer}>
                     <Image 
-                        source={require("../../../../assets/home/bookings/members.png")}
+                        source={Resources.icons.members}
                         resizeMode="contain"
                         style={styles.membersIcon}
                     />
@@ -138,8 +139,8 @@ const styles = StyleSheet.create({
         alignItems: 'center',
     },
     membersIcon: {
-        height: 30,
-        width: 30,
+        height: 22,
+        width: 22,
     },
     membersTextWrapper: {
         marginLeft: 5,

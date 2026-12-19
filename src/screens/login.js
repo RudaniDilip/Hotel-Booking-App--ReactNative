@@ -12,6 +12,7 @@ import * as RootNavigation from '../navigation/RootNavigation';
 import Input from '../components/login/Input';
 import Button from '../components/login/Button';
 import colors from '../theme/colors';
+import Resources from '../resources';
 
 export default function Login() {
     const [passwordSecure, setPasswordSecure] = useState(true);
@@ -21,7 +22,7 @@ export default function Login() {
             resizeMode="cover"
             style={styles.backgroundImage}
             blurRadius={2}
-            source={require('../../assets/login/background.jpg')}
+            source={Resources.images.loginBackground}
         />
         <View style={styles.overlay} />
         <View style={styles.formContainer}>
@@ -32,15 +33,15 @@ export default function Login() {
                     placeholder="Email Address"
                     keyboardType="email-address"
                     autoCapitalize="none"
-                    leadingIcon={require("../../assets/login/mail.png")}
+                    leadingIcon={Resources.icons.mail}
                 />
                 <View style={{height: 25}} />
                 <Input
                     placeholder="Password"
                     secure={passwordSecure}
                     endingAction={()=>setPasswordSecure(!passwordSecure)}
-                    leadingIcon={require("../../assets/login/key.png")}
-                    endingIcon={require("../../assets/login/view.png")}
+                    leadingIcon={Resources.icons.key}
+                    endingIcon={Resources.icons.view}
                 />
             </View>
             <Button title="Login to account" action={()=> RootNavigation.navigate("main")} />

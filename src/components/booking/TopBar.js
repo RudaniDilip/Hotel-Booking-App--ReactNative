@@ -2,6 +2,7 @@ import React from 'react';
 import { View, Image, StyleSheet, TouchableWithoutFeedback } from 'react-native';
 
 import Icon from 'react-native-vector-icons/FontAwesome5';
+import Resources from '../../resources';
 
 function TopBar(props) {
     const {leadingAction, favoriteAction = ()=>{}, isFavorite = false} = props;
@@ -11,7 +12,7 @@ function TopBar(props) {
             <TouchableWithoutFeedback onPress={leadingAction}>
                 <View style={styles.leadingWrapper}>
                     <Image
-                        source={require("../../../assets/booking/back.png")}
+                        source={Resources.icons.back}
                         resizeMode="contain"
                         style={styles.backIcon}
                     />
