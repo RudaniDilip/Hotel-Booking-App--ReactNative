@@ -10,5 +10,7 @@ Hotel Booking App (UI) created with **React Native**, based on a design concept 
 ## Contribute
 Fork the repository and push the changes to the **master** branch. You can submit a pull request, if your code passes the review it will be merged to the main branch.
 
+https://redq.io/blog/build-react-listing-hotel-app-tripfinder-template
+
 ## License
 Licensed under the [MIT License](./LICENSE).
