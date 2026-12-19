@@ -1,50 +1,46 @@
-import React, {useState} from 'react';
-import { View, StyleSheet, Dimensions } from 'react-native';
-
-import Carousel from 'react-native-snap-carousel';
+import React from 'react';
+import { View, FlatList, StyleSheet } from 'react-native';
 
 import * as RootNavigation from '../../../navigation/RootNavigation';
 
 import Booking from './booking';
 
-const {width} = Dimensions.get('window');
-
 export default function Slider(props) {
-    let carousel;
-
     const {items} = props;
-    const [activeIndex, setActiveIndex] = useState(0);
 
     return <View style={styles.container}>
-        <View style={styles.wrapper}>
-            <Carousel
-                layout={"default"}
-                ref={ref => carousel = ref}
-                data={items}
-                sliderWidth={width}
-                itemWidth={250}
-                inactiveSlideOpacity={0.9}
-                inactiveSlideScale={0.95}
-                ItemSeparatorComponent={()=><View style={{width: 0}}/>}
-                renderItem={(itemProp) => (
+        <FlatList
+            horizontal
+            data={items}
+            keyExtractor={(item, index) => item.id || String(index)}
+            showsHorizontalScrollIndicator={false}
+            snapToInterval={270}
+            decelerationRate="fast"
+            contentContainerStyle={styles.listContent}
+            renderItem={({item, index}) => (
+                <View style={styles.slide}>
                     <Booking
-                        {...itemProp}
-                        onTap={()=> RootNavigation.navigate("booking", { hotel: itemProp.item })}
+                        item={item}
+                        index={index}
+                        onTap={()=> RootNavigation.navigate("booking", { hotel: item })}
                     />
-                )}
-                onSnapToItem = { index => setActiveIndex(index) } 
-            />
-        </View>
+                </View>
+            )}
+        />
     </View>;
 }
-
 
 const styles = StyleSheet.create({
     container: {
         flex: 1,
     },
-    wrapper: {
-        flex: 1,
-        flexDirection:'row',
+    listContent: {
+        paddingHorizontal: 14,
+        paddingTop: 6,
+        paddingBottom: 90,
+    },
+    slide: {
+        width: 250,
+        marginRight: 16,
     },
 });

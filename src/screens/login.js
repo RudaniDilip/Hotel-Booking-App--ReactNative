@@ -11,6 +11,7 @@ import * as RootNavigation from '../navigation/RootNavigation';
 
 import Input from '../components/login/Input';
 import Button from '../components/login/Button';
+import colors from '../theme/colors';
 
 export default function Login() {
     const [passwordSecure, setPasswordSecure] = useState(true);
@@ -22,6 +23,7 @@ export default function Login() {
             blurRadius={2}
             source={require('../../assets/login/background.jpg')}
         />
+        <View style={styles.overlay} />
         <View style={styles.formContainer}>
             <Text style={styles.title}>Hotel Booking</Text>
             <Text style={styles.subtitle}>Easy To Book Your Hotel</Text>
@@ -67,6 +69,10 @@ const styles = StyleSheet.create({
         width: '100%',
         height: '100%',
     },
+    overlay: {
+        ...StyleSheet.absoluteFillObject,
+        backgroundColor: colors.overlayDark,
+    },
     formContainer: {
         flex: 1,
         justifyContent: 'center', 
@@ -88,7 +94,8 @@ const styles = StyleSheet.create({
     },
     subtitle: {
         fontSize: 13,
-        color: '#fff',
+        color: colors.accent,
+        letterSpacing: 1,
         textAlign: 'center',
     },
     inputsContainer: {

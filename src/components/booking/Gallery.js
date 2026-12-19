@@ -4,7 +4,7 @@ import { View, StyleSheet, Image } from 'react-native'
 export default function Gallery(props) {
     const {image} = props;
 
-    return <View>
+    return <View style={styles.container}>
         <View style={styles.overlay} />
         <Image
             source={image}
@@ -15,9 +15,14 @@ export default function Gallery(props) {
 }
 
 const styles = StyleSheet.create({
+    container: {
+        flex: 1,
+        width: '100%',
+        height: '100%',
+    },
     overlay: {
         ...StyleSheet.absoluteFillObject,
-        backgroundColor: 'rgba(0,0,0,0.1)',
+        backgroundColor: 'rgba(9, 26, 23, 0.25)',
         zIndex: 1,
     },
     topSectionBg: {

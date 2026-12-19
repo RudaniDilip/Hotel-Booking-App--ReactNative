@@ -1,14 +1,14 @@
 {
   "expo": {
     "name": "Hotel Booking App",
-    "slug": "HotelBookingAppUIRN",
+    "slug": "hotel-booking-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "splash": {
       "image": "./assets/splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#0D2B27"
     },
     "updates": {
       "fallbackToCacheTimeout": 0
@@ -17,16 +17,20 @@
       "**/*"
     ],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rudanidilip.hotelbooking"
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png"
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D2B27"
       },
-      "package": "com.naeemqaswar.HotelBookingAppUIRN"
+      "package": "com.rudanidilip.hotelbooking"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "themeColor": "#0D2B27",
+      "backgroundColor": "#0D2B27"
     }
   }
 }

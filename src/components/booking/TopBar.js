@@ -40,7 +40,9 @@ export default TopBar;
 
 const styles = StyleSheet.create({
     container: {
-        flex: 1, 
+        width: '100%',
+        left: 0,
+        right: 0,
         flexDirection: 'row',
         paddingTop: 45,
         paddingHorizontal: 15,

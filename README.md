@@ -1,14 +1,22 @@
 # Hotel Booking App (UI) - React Native
 
-Hotel Booking App (UI) created with **React Native**, based on a design concept found on UpLabs, showing a bit different perspective about how the listing and detail of a booking can be displayed in a mobile app. **Application release is available under this drive link - [App APK](https://drive.google.com/file/d/1EldUfRZPt2q2Pt0KOSpwaTFvTQ2SgBme/view?usp=sharing)**
+A modern **Hotel Booking App** mobile UI built with **React Native** and **Expo**, featuring a luxury emerald-and-gold theme across authentication, hotel discovery, category filtering, search, and detailed property booking screens.
 
 ### Preview
 <div align="center">
-<img src="https://raw.githubusercontent.com/naeemqaswar/hotel-booking-app-ui-rn/main/assets/demos/preview.png"/>
+<img src="./assets/demos/preview.png" alt="Hotel Booking App Preview"/>
 </div>
 
-## Contribute
-Fork the repository and push the changes to the **master** branch. You can submit a pull request, if your code passes the review it will be merged to the main branch.
+## Run Locally
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the app:
+   ```bash
+   npm run web
+   ```
+   *(Or use `npm start`, `npm run android`, or `npm run ios`.)*
 
 https://redq.io/blog/build-react-listing-hotel-app-tripfinder-template
 

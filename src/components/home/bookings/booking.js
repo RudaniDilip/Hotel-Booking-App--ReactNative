@@ -1,8 +1,9 @@
 import React, {useState} from 'react';
 import { View, Text, Image, StyleSheet, TouchableWithoutFeedback } from 'react-native';
 
-import StarRating from 'react-native-star-rating';
+import StarRating from '../../common/StarRating';
 import Icon from 'react-native-vector-icons/FontAwesome5';
+import colors from '../../../theme/colors';
 
 const borderRadius = 10;
 
@@ -34,7 +35,7 @@ function Booking({item, onTap}) {
             <View style={styles.rightInfo}>
                 <TouchableWithoutFeedback onPress={() => setBookmarked(!bookmarked)}>
                     <View>
-                        <Icon name="bookmark" color={bookmarked ? "#dbb16c" : "#fff"} solid={bookmarked} size={21}/>
+                        <Icon name="bookmark" color={bookmarked ? colors.accent : colors.textOnDark} solid={bookmarked} size={21}/>
                     </View>
                 </TouchableWithoutFeedback>
             </View>
@@ -47,8 +48,8 @@ function Booking({item, onTap}) {
                 starSize={14}
                 fullStar="star"
                 emptyStar="star"
-                fullStarColor="#dbb16c"
-                emptyStarColor="#6a6751"
+                fullStarColor={colors.accent}
+                emptyStarColor={colors.accentMuted}
             />
         </View>
     </View>;
@@ -71,7 +72,7 @@ export default Booking;
 const styles = StyleSheet.create({
     container: {
         position: 'relative',
-        backgroundColor:'#1a303d',
+        backgroundColor: colors.primary,
         borderRadius: 10,
         height: 370,
         marginHorizontal: 10,
@@ -93,10 +94,11 @@ const styles = StyleSheet.create({
         top: 20,
         left: 0,
         zIndex: 9,
-        backgroundColor: '#1a303d',
+        backgroundColor: colors.primary,
     },
     tagText: {
-        color: '#fff',
+        color: colors.accent,
+        fontWeight: 'bold',
         fontSize: 12,
     },
     image: {

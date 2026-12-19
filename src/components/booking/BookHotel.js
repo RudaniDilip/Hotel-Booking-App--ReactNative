@@ -1,5 +1,6 @@
 import React from 'react'
 import { View, Text, StyleSheet, TouchableHighlight } from 'react-native'
+import colors from '../../theme/colors';
 
 export default function BookHotel(props) {
     const {title, action = ()=>{}} = props;
@@ -7,7 +8,7 @@ export default function BookHotel(props) {
     return <TouchableHighlight
         onPress={action}
         style={styles.button}
-        underlayColor="#0e0e0e"
+        underlayColor={colors.accentMuted}
     >
         <View style={styles.wrapper}>
             <Text style={styles.text}>{title}</Text>
@@ -17,23 +18,25 @@ export default function BookHotel(props) {
 
 const styles = StyleSheet.create({
     button:{
-        backgroundColor: '#4a7187',
+        backgroundColor: colors.accent,
         paddingVertical: 15,
         paddingHorizontal: 15,
-        borderRadius: 7,
+        borderRadius: 10,
         
         elevation: 5,
         shadowColor: '#000',
         shadowOffset: {width: 0, height: 0},
-        shadowOpacity: 0.1,
-        shadowRadius: 5,
+        shadowOpacity: 0.15,
+        shadowRadius: 6,
     },
     wrapper:{
-        borderRadius: 7,
+        borderRadius: 10,
     },
     text:{
-        color: '#fff',
+        color: colors.primary,
         fontSize: 16,
+        fontWeight: 'bold',
+        letterSpacing: 0.5,
         textAlign:'center',
     },
 });

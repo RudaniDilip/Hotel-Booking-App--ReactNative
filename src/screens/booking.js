@@ -7,6 +7,7 @@ import {
 } from 'react-native';
 
 import * as RootNavigation from '../navigation/RootNavigation';
+import colors from '../theme/colors';
 
 import TopBar from '../components/booking/TopBar';
 import Facility from '../components/booking/Facility';
@@ -72,7 +73,7 @@ const topSectionHeight = height / 1.9;
 const styles = StyleSheet.create({
     screen: {
         flex: 1,
-        backgroundColor: '#1a2f3b',
+        backgroundColor: colors.primary,
     },
     bookingHead: {
         height: topSectionHeight,
@@ -81,7 +82,7 @@ const styles = StyleSheet.create({
         zIndex: 2,
         marginTop: -120,
         flex: 1,
-        backgroundColor: '#fff',
+        backgroundColor: colors.background,
         borderTopLeftRadius: 50,
         borderTopRightRadius: 50,
         paddingVertical: '8%',
@@ -94,7 +95,7 @@ const styles = StyleSheet.create({
         borderTopRightRadius: 50,
         paddingVertical: '8%',
         paddingHorizontal: '10%',
-        backgroundColor: '#1a2f3b',
+        backgroundColor: colors.primary,
     },
     facilitiesContainer: {
         flexDirection: 'row',

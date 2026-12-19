@@ -2,6 +2,7 @@ import React from 'react';
 import { View, Text, StyleSheet, TextInput } from 'react-native';
 
 import Icon from 'react-native-vector-icons/FontAwesome5';
+import colors from '../../theme/colors';
 
 export default function Search(props) {
     const {title, inputPlaceholder, value, onChangeText} = props;
@@ -9,7 +10,7 @@ export default function Search(props) {
     return <View style={styles.container}>
         <Text style={styles.title}>{title}</Text>
         <View style={styles.inputContainer}>
-            <Icon name="search" color="#1a303d" size={20}/>
+            <Icon name="search" color={colors.primary} size={18}/>
             <View style={styles.inputWrapper}>
                 <TextInput 
                     placeholder={inputPlaceholder}
@@ -24,9 +25,10 @@ export default function Search(props) {
 
 const styles = StyleSheet.create({
     container: {
-        height: '65%',
+        height: '62%',
         justifyContent: 'center',
         alignItems: 'center',
+        paddingBottom: 20,
     },
     title: {
         fontSize: 25,
@@ -42,7 +44,7 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         alignItems: 'center',
         justifyContent: 'center',
-        backgroundColor: '#fff',
+        backgroundColor: colors.surface,
     },
     inputWrapper: {
         width: '70%',
@@ -50,6 +52,6 @@ const styles = StyleSheet.create({
     },
     input:{
         fontSize: 13,
-        color: '#1a303d',
+        color: colors.textPrimary,
     },
 });

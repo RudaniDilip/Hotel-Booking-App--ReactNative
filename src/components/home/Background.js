@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, StyleSheet, Image } from 'react-native';
+import colors from '../../theme/colors';
 
 export default function Background(props) {
     const {image} = props;
@@ -23,7 +24,7 @@ const styles = StyleSheet.create({
         width: '100%',
         height: '100%',
         position: 'absolute',
-        backgroundColor: 'rgba(14, 14, 14, 0.7)',
+        backgroundColor: colors.overlayDark,
     },
     image:{
         width: '100%',

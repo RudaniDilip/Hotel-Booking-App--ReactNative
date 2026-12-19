@@ -1,7 +1,8 @@
 import React from 'react';
 import { View, Text, StyleSheet, TouchableWithoutFeedback } from 'react-native';
 
-import StarRating from 'react-native-star-rating';
+import StarRating from '../common/StarRating';
+import colors from '../../theme/colors';
 
 export default function Info(props) {
     const {title, location, price, rating, description, readMoreAction, expanded = false} = props;
@@ -25,7 +26,8 @@ export default function Info(props) {
                         starSize={14}
                         fullStar="star"
                         emptyStar="star"
-                        fullStarColor="#dbb16c"
+                        fullStarColor={colors.accent}
+                        emptyStarColor={colors.surfaceMuted}
                     />
                 </View>
                 <Text style={styles.sectionTitle}>{rating} Star Reviews</Text>
@@ -48,11 +50,13 @@ const styles = StyleSheet.create({
         fontSize: 33,
         lineHeight: 33,
         fontWeight: 'bold',
+        color: colors.textPrimary,
     },
     sectionTitle:{
         fontSize: 17,
         fontWeight: 'bold',
         fontFamily: 'sans-serif',
+        color: colors.textPrimary,
     },
     statsContainer:{
         paddingTop: 15,
@@ -70,7 +74,7 @@ const styles = StyleSheet.create({
     priceValue:{
         fontSize: 60,
         lineHeight: 70,
-        color: '#dcb26a',
+        color: colors.accent,
         fontWeight: 'bold',
         fontFamily: 'sans-serif',
     },
@@ -83,12 +87,13 @@ const styles = StyleSheet.create({
     },
     description:{
         lineHeight: 22,
+        color: colors.textSecondary,
     },
     readMoreContainer:{
         paddingVertical: 15,
     },
     readMoreText:{
-        color: '#dcb26a',
+        color: colors.accent,
         fontSize: 16,
         fontWeight: 'bold',
     },

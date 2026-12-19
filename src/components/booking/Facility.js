@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, Text, StyleSheet, Image } from 'react-native';
+import colors from '../../theme/colors';
 
 export default function Facility(props) {
     const {title, icon} = props;
@@ -29,7 +30,7 @@ const styles = StyleSheet.create({
         width: 30,
     },
     facilityText: {
-        color: '#bec3c5',
+        color: colors.textOnDarkMuted,
         fontSize: 16,
     },
 });

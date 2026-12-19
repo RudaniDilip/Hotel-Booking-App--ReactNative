@@ -6,6 +6,7 @@ import {
     StyleSheet, 
     TouchableWithoutFeedback,
 } from 'react-native';
+import colors from '../../theme/colors';
 
 export default function Input(props) {
     const {
@@ -60,7 +61,9 @@ const styles = StyleSheet.create({
         borderTopRightRadius: 15,
         borderBottomLeftRadius: 15,
         borderBottomRightRadius: 15,
-        backgroundColor: 'rgba(225, 225, 225, 0.5)'
+        backgroundColor: colors.overlayInput,
+        borderWidth: 1,
+        borderColor: 'rgba(212, 168, 87, 0.35)',
     },
     inputIcon:{
         width: 15,

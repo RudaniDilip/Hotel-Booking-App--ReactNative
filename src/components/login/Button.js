@@ -1,5 +1,6 @@
 import React from 'react';
 import { Text, TouchableHighlight, StyleSheet } from 'react-native';
+import colors from '../../theme/colors';
 
 export default function Button(props) {
     const {title, action} = props;
@@ -7,7 +8,7 @@ export default function Button(props) {
     return <TouchableHighlight 
         onPress={action}
         style={styles.container}
-        underlayColor="rgba(0, 0, 0, 0.7)"
+        underlayColor={colors.overlayLoginButtonUnderlay}
     >
         <Text style={styles.text}>{title}</Text>
     </TouchableHighlight>
@@ -17,17 +18,21 @@ const styles = StyleSheet.create({
     container:{
         width: '100%',
         alignItems: 'center',
-        paddingVertical: 20,
+        paddingVertical: 18,
         paddingHorizontal: 25,
-        borderTopLeftRadius: 15,
-        borderTopRightRadius: 15,
-        borderBottomLeftRadius: 15,
-        borderBottomRightRadius: 15,
-        backgroundColor: 'rgba(0, 0, 0, 0.5)'
+        borderRadius: 15,
+        backgroundColor: colors.accent,
+        elevation: 4,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 3 },
+        shadowOpacity: 0.25,
+        shadowRadius: 6,
     },
     text:{
-        color: '#fff',
-        fontSize: 13,
+        color: colors.primary,
+        fontSize: 14,
+        fontWeight: 'bold',
+        letterSpacing: 0.5,
         textAlign: 'center',
     },
 });

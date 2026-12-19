@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, StyleSheet, TouchableWithoutFeedback, Text } from 'react-native';
+import colors from '../../../theme/colors';
 
 export default function TabBar(props) {
     const {tabs, selected, choose} = props;
@@ -9,9 +10,10 @@ export default function TabBar(props) {
 
         return <TouchableWithoutFeedback key={key} onPress={()=> choose(key)}>
             <Text style={[styles.label, { 
-                color: focused ? 'black': '#d4d4d4', 
+                color: focused ? colors.primary : colors.textMuted, 
                 fontWeight: focused ? 'bold': '500', 
                 borderBottomWidth: focused ? 3:0,
+                borderBottomColor: colors.accent,
             }]}>
                 {title}
             </Text>

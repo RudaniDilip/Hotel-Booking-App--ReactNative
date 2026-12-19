@@ -9,6 +9,7 @@ import {
 } from 'react-native';
 
 import MaterialCommunityIcons from 'react-native-vector-icons/MaterialCommunityIcons';
+import colors from '../theme/colors';
 
 const TabBar = ({ state, descriptors, navigation }) => {
     const focusedOptions = descriptors[state.routes[state.index].key].options;
@@ -32,7 +33,7 @@ const TabBar = ({ state, descriptors, navigation }) => {
     const _navIcon = (screen, isFocused) => {
         let _name;
         let _size = isFocused ? 17:29;
-        let _color = isFocused ? '#fff':'#1a303d';
+        let _color = isFocused ? colors.accent : colors.primary;
         let _outlineName = !isFocused ? '-outline':'';
 
         switch (screen) {
@@ -115,10 +116,17 @@ const styles = StyleSheet.create({
         position: 'absolute',
         bottom: 15,
         // backgroundColor: 'red',
-        backgroundColor: '#f7f7f7',
+        backgroundColor: colors.surface,
         paddingHorizontal: 10,
         paddingVertical: 10,
         borderRadius: 50,
+        borderWidth: 1,
+        borderColor: colors.surfaceMuted,
+        elevation: 6,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 4 },
+        shadowOpacity: 0.08,
+        shadowRadius: 10,
     },
     navAction:{
         flex: 1, 
@@ -135,11 +143,12 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         justifyContent: 'center',
         alignContent: 'center',
-        backgroundColor: '#1a303d',
+        backgroundColor: colors.primary,
         borderRadius: 30,
     },
     navActionText:{
-        color: '#fff',
+        color: colors.textOnDark,
         fontSize: 16,
+        fontWeight: '600',
     },
 });

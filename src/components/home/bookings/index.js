@@ -3,6 +3,7 @@ import { View, Text, StyleSheet, Dimensions } from 'react-native';
 
 import Slider from './slider';
 import TabBar from './TabBar';
+import colors from '../../../theme/colors';
 
 const {height} = Dimensions.get('screen');
 
@@ -47,8 +48,8 @@ const styles = StyleSheet.create({
       zIndex: 2,
       flex: 1,
       minHeight: height/1.8,
-      marginTop: -90,
-      backgroundColor: '#fff',
+      marginTop: -52,
+      backgroundColor: colors.background,
       borderTopLeftRadius: 50,
       borderTopRightRadius: 50,
   },
@@ -59,7 +60,7 @@ const styles = StyleSheet.create({
       paddingBottom: 60,
   },
   emptyText: {
-      color: '#6b7c87',
+      color: colors.textSecondary,
       fontSize: 16,
   },
 });
